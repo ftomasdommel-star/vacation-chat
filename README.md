@@ -148,3 +148,4 @@ Remember to add your `XAI_API_KEY` to your deployment environment variables.
 
 MIT License - feel free to use this for your vacation rental properties!
 # vacation-chat
+# vacation-chat
